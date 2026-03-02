@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Forest | Озеленение и благоустройство</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Inter','Segoe UI',sans-serif;
+  background:#F5F7F5;
+  color:#1A3A1A;
+  line-height:1.7;
+}
+
+/* HERO */
+.hero{
+  min-height:400px;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1558904541-efa843a96f01?w=1600')
+    center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+  padding:80px 20px;
+}
+
+.hero-content{
+  max-width:800px;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:18px;
+  opacity:.9;
+}
+
+/* MAIN */
+.container{
+  max-width:1200px;
+  margin:0 auto;
+  padding:80px 25px;
+}
+
+.section{margin-top:100px}
+
+h2{
+  font-size:36px;
+  margin-bottom:40px;
+  border-left:5px solid #4A7C4E;
+  padding-left:18px;
+}
+
+/* CARDS */
+.card{
+  background:#fff;
+  padding:35px;
+  border-radius:18px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+.grid-4{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+/* ===== PROJECTS ===== */
+
+.project{
+  background:#F2F5F2;
+  border-radius:30px;
+  padding:70px;
+  margin-bottom:90px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.06);
+  border-top:4px solid #4A7C4E;
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  gap:70px;
+  align-items:center;
+  transition:.3s;
+}
+
+/* Чередование */
+.project:nth-of-type(even){
+  grid-template-columns:1.1fr 0.9fr;
+}
+
+.project:nth-of-type(even) .project-image{
+  order:-1;
+}
+
+.project:hover{
+  transform:translateY(-6px);
+  box-shadow:0 18px 45px rgba(0,0,0,0.12);
+}
+
+/* Фото */
+.project-image{
+  width:100%;
+  aspect-ratio:4/3; /* более солидный формат */
+  border-radius:25px;
+  overflow:hidden;
+}
+
+.project-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* Мета */
+.project-meta{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  margin:25px 0;
+}
+
+.project-meta strong{
+  display:block;
+  font-size:13px;
+  color:#4A7C4E;
+  text-transform:uppercase;
+  margin-bottom:6px;
+}
+
+.project ul{
+  margin-left:20px;
+  margin-top:15px;
+}
+
+.project li{margin-bottom:8px}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.gallery img{
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:18px;
+  cursor:pointer;
+  transition:.4s;
+  box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.gallery img:hover{transform:scale(1.05)}
+
+.lightbox{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.95);
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+.lightbox img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:16px;
+}
+
+/* Адаптация */
+@media(max-width:992px){
+  .project{
+    grid-template-columns:1fr !important;
+    padding:40px;
+  }
+
+  .project-image{
+    order:0 !important;
+  }
+
+  .project-meta{
+    grid-template-columns:1fr;
+  }
+}
+
+@media(max-width:768px){
+  .hero h1{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="hero-small">Green Forest</div>
+    <h1>Озеленение и благоустройство территорий</h1>
+    <p>Профессиональная команда с практическим опытом</p>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="section">
+<h2>О компании</h2>
+
+<div class="card" style="margin-bottom:40px;">
+<strong>Green Forest</strong> — Более 18 лет опыта в сфере озеленения и благоустройства территорий.
+<br><br>
+Мы создаём эстетичные, функциональные и долговечные зелёные пространства для частных, коммерческих и общественных объектов, объединяя профессионализм, качество и внимание к деталям
+</div>
+
+<div class="grid-4">
+
+<div class="card">
+<h3>🌱 Опыт работы</h3>
+Green Forest имеет практический опыт реализации проектов различной сложности — от благоустройства отдельных участков до комплексного озеленения территорий.
+В портфолио представлены выполненные проекты, подтверждающие наш профессионализм и способность работать в реальных условиях в установленные сроки.
+</div>
+
+<div class="card">
+<h3>⭐ Ключевое преимущество</h3>
+Наше основное преимущество — индивидуальный подход к каждому объекту, соблюдение технических требований и внимание к деталям.
+Мы создаём зелёные пространства, которые гармонично вписываются в окружающую среду и сохраняют декоративность на протяжении долгого времени.
+</div>
+
+<div class="card">
+<h3>🔧 Подход к работе</h3>
+Каждый проект начинается с анализа территории, климатических условий и требований заказчика.
+<br><br>
+<strong>Особое внимание уделяется:</strong>
+<ul>
+<li>Подбору растений, адаптированных к региону</li>
+<li>Качеству посадочных работ</li>
+<li>Долговечности и устойчивости зелёных насаждений</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌍 Экологичность</h3>
+Мы придерживаемся принципов бережного отношения к природе, применяем экологически обоснованные решения и стремимся к рациональному использованию ресурсов.
+<br><br>
+<strong>В работе используются устойчивые решения:</strong>
+<ul>
+<li>Сохранение природных ресурсов</li>
+<li>Минимизация применения химических средств</li>
+<li>Долговечность и здоровье зелёных насаждений</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<section class="advantages-section">
+<div class="container">
+<h2>Наши преимущества</h2>
+<div class="grid-4">
+<div class="card"><h3>🏆 Гарантия качества</h3>Используем профессиональный посадочный материал и современные технологии озеленения.</div>
+<div class="card highlight"><h3>📐 Индивидуальный проект</h3>Каждый объект разрабатывается с учётом архитектуры, ландшафта и пожеланий заказчика.</div>
+<div class="card"><h3>⏱ Соблюдение сроков</h3>Работы выполняются строго по утверждённому графику без потери качества.</div>
+<div class="card"><h3>💼 Комплексный подход</h3>От анализа территории до дальнейшего обслуживания зелёных насаждений.</div>
+<div class="card"><h3>👷 Опытная команда</h3>Специалисты с практическим опытом реализации частных и коммерческих проектов.</div>
+<div class="card"><h3>🔒 Работа по договору</h3>Официальное оформление сотрудничества и ответственность за результат.</div>
+<div class="card"><h3>🌿 Современные решения</h3>Применяем актуальные ландшафтные тенденции и технологичные системы полива.</div>
+<div class="card"><h3>🚜 Собственная техника</h3>Профессиональное оборудование для быстрой и качественной реализации проектов.</div>
+</div>
+</div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="section">
+<h2>Наши услуги</h2>
+<div class="grid-3">
+<div class="card">🌳 Озеленение территорий под ключ</div>
+<div class="card">🌲 Посадка деревьев и кустарников</div>
+<div class="card">🌿 Устройство газонов и клумб</div>
+<div class="card">✂ Уход за зелёными насаждениями</div>
+<div class="card">🍂 Сезонные работы</div>
+<div class="card">💧 Системы полива</div>
+</div>
+</section>
+
+<!-- НАВЫКИ -->
+<section class="section">
+<h2>Навыки и компетенции</h2>
+<div class="grid-3">
+<div class="card">Подбор растений с учётом климата</div>
+<div class="card">Планирование схем посадки</div>
+<div class="card">Профессиональный уход и обрезка</div>
+<div class="card">Знание агротехнических норм</div>
+<div class="card">Работа с различными объектами</div>
+<div class="card">Профессиональный инвентарь</div>
+</div>
+</section>
+
+<!-- ПРОЕКТЫ -->
+<section class="section">
+<h2>Наши проекты</h2>
+
+<!-- 1 -->
+<div class="project">
+<div>
+<h3>Aquasia Resort and Spa Almaty</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Курортный комплекс
+</div>
+<div>
+<strong>Локация</strong>
+Алматинская область
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Комплексное озеленение территории</li>
+<li>Создание зон отдыха</li>
+<li>Посадка декоративных растений</li>
+<li>Посадка хвойных деревьев</li>
+<li>Интеграция ландшафта</li>
+</ul>
+
+<p><strong>Результат:</strong> Современная благоустроенная территория премиального уровня.</p>
+</div>
+
+<div class="project-image">
+<img src="https://files.catbox.moe/xixhp7.png" alt="">
+</div>
+</div>
+
+
+<!-- 2 -->
+<div class="project">
+<div>
+<h3>ЖК Жулдыз</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Жилой комплекс
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Комплексное благоустройство</li>
+<li>Газоны и клумбы</li>
+<li>Посадка деревьев и кустарников</li>
+<li>Монтаж системы полива</li>
+</ul>
+
+<p><strong>Результат:</strong> Комфортная зелёная среда для жителей комплекса.</p>
+</div>
+
+<div class="project-image">
+<img src="https://files.catbox.moe/dvqe86.jpg" alt="">
+</div>
+</div>
+
+
+<!-- 3 -->
+<div class="project">
+<div>
+<h3>Бизнес-центр Green Plaza</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Коммерческий объект
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Ландшафтное проектирование</li>
+<li>Посадка хвойных деревьев</li>
+<li>Рулонный газон</li>
+<li>Оформление входной зоны</li>
+</ul>
+
+<p><strong>Результат:</strong> Презентабельная территория делового центра.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 4 -->
+<div class="project">
+<div>
+<h3>Частный коттедж</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Частный дом
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Благоустройство приусадебной территории</li>
+<li>Декоративные растения</li>
+<li>Устройство газона</li>
+</ul>
+
+<p><strong>Результат:</strong> Уютный и гармоничный ландшафт участка.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 5 -->
+<div class="project">
+<div>
+<h3>Гостиничный комплекс</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Отель
+</div>
+<div>
+<strong>Локация</strong>
+Алматинская область
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Озеленение территории отдыха</li>
+<li>Декоративные композиции</li>
+<li>Система полива</li>
+</ul>
+
+<p><strong>Результат:</strong> Комфортное пространство для гостей.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 6 -->
+<div class="project">
+<div>
+<h3>Парк отдыха</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Общественное пространство
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Посадка деревьев</li>
+<li>Создание прогулочных зон</li>
+<li>Газоны и зелёные насаждения</li>
+</ul>
+
+<p><strong>Результат:</strong> Современный городской парк.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 7 -->
+<div class="project">
+<div>
+<h3>Частная резиденция</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Резиденция
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Премиальное озеленение</li>
+<li>Хвойные композиции</li>
+<li>Автоматический полив</li>
+</ul>
+
+<p><strong>Результат:</strong> Элегантный декоративный сад.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1507089947367-4c1da9773a56?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 8 -->
+<div class="project">
+<div>
+<h3>Жилой квартал</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Жилой комплекс
+</div>
+<div>
+<strong>Локация</strong>
+Алматинская область
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Комплексное озеленение двора</li>
+<li>Газоны</li>
+<li>Декоративные растения</li>
+</ul>
+
+<p><strong>Результат:</strong> Комфортная зелёная среда для жителей.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1600607687644-c7f34f7e94f4?w=1200" alt="">
+</div>
+</div>
+
+
+<!-- 9 -->
+<div class="project">
+<div>
+<h3>Административное здание</h3>
+
+<div class="project-meta">
+<div>
+<strong>Тип объекта</strong>
+Офисное здание
+</div>
+<div>
+<strong>Локация</strong>
+Алматы
+</div>
+</div>
+
+<strong>Выполненные работы:</strong>
+<ul>
+<li>Оформление входной группы</li>
+<li>Посадка хвойных деревьев</li>
+<li>Устройство рулонного газона</li>
+</ul>
+
+<p><strong>Результат:</strong> Современная и презентабельная территория.</p>
+</div>
+
+<div class="project-image">
+<img src="https://images.unsplash.com/photo-1505842465776-3f3b37e5b1d3?w=1200" alt="">
+</div>
+</div>
+
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section class="section">
+<h2>Галерея работ</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/dllrju.jpg" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/hf92q3.jpg" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/n9i3ex.jpg" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/wb6fnd.png" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/mar0sf.jpg" onclick="openLightbox(this)">
+<img src="https://files.catbox.moe/qgd7on.jpg" onclick="openLightbox(this)">
+</div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+<img id="lightbox-img">
+</div>
+
+<script>
+function openLightbox(img){
+  document.getElementById('lightbox-img').src = img.src;
+  document.getElementById('lightbox').style.display = 'flex';
+}
+function closeLightbox(){
+  document.getElementById('lightbox').style.display = 'none';
+}
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape") closeLightbox();
+});
+</script>
+
+</body>
+</html>
